@@ -4,4 +4,6 @@ BUGKU
 CTFshow（质量差点）  
 bugku  
 新手可以玩一下buuoj  
-pwn2own
+pwn2own  
+北京大学课程《安全模型》：https://zh.coursera.org/learn/os-virtsecurity/lecture/KyRda/7-1-an-quan-mo-xing-ji-ben-yao-qiu-08-07  
+南京大学课件《安全模型》：http://cs.nju.edu.cn/huanghao/Security/ch06-SecModel.pdf 
