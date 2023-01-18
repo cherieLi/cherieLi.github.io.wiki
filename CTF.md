@@ -22,3 +22,4 @@ https://github.com/tennc/fuzzdb/tree/master/dict/big-dict_457M
 https://github.com/theonlypwner/crc32  
 10：关于彩虹表及其资源地址 http://www.ha97.com/4009.html  
 http://www.srxh1314.com/rainbow-tables-and-how-to-use.html  
+《白帽子讲浏览器安全》  
