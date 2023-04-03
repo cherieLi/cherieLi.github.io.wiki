@@ -1,5 +1,5 @@
-CI 持续集成  CD 持续交付
-Jenkins   
+CI 持续集成  CD 持续交付  
+Jenkins  (http://jenkins-ci.org/)    
 fossid
 
 
