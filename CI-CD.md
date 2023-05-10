@@ -4,7 +4,7 @@ fossid
 
 
 C-C++:
-gtest  
+gtest  (googletest框架)
 lcov  
 flexelint  
 cmetrics  
