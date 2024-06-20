@@ -21,5 +21,5 @@ python:
 pylint  
 
 
-java: maven就是包管理，就是按照pom.xml来执行的
+java: maven就是包管理，就是按照pom.xml来执行的  
 sonarqube
